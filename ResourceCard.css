@@ -1,0 +1,54 @@
+.resource-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.resource-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.resource-title {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.resource-title a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.resource-title a:hover {
+  color: #007BFF;
+}
+
+.resource-subject-badge {
+  background-color: #e7f3ff;
+  color: #007BFF;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.resource-card-footer {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #777;
+  display: flex;
+  justify-content: space-between;
+}
